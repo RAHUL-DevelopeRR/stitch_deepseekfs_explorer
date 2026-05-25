@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dhanyaa Heart &amp; Diabetes Centre | Coimbatore</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f3f4f5",
+                        "on-primary-fixed-variant": "#92002a",
+                        "deep-crimson": "#D20A42",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-tertiary-container": "#a0fde3",
+                        "on-error-container": "#93000a",
+                        "clinical-blue": "#0D47A1",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#ffb2b7",
+                        "on-surface": "#191c1d",
+                        "text-primary": "#1A1C1E",
+                        "secondary": "#4c56af",
+                        "on-background": "#191c1d",
+                        "secondary-fixed-dim": "#bdc2ff",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#ffe5e5",
+                        "on-secondary-container": "#27308a",
+                        "tertiary-fixed": "#97f4db",
+                        "secondary-fixed": "#e0e0ff",
+                        "on-surface-variant": "#5c3f41",
+                        "on-secondary-fixed": "#000767",
+                        "primary-container": "#d20a42",
+                        "success-green": "#2E7D32",
+                        "inverse-surface": "#2e3132",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#ffdadb",
+                        "on-primary-fixed": "#40000d",
+                        "tertiary-container": "#007864",
+                        "tertiary-fixed-dim": "#7bd7bf",
+                        "surface": "#f8f9fa",
+                        "on-tertiary-fixed-variant": "#005143",
+                        "surface-variant": "#e1e3e4",
+                        "secondary-container": "#959efd",
+                        "surface-tint": "#be003a",
+                        "primary": "#a60031",
+                        "soft-red-bg": "#FFF5F7",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#e7e8e9",
+                        "outline-variant": "#e5bdbe",
+                        "surface-bright": "#f8f9fa",
+                        "warning-amber": "#ED6C02",
+                        "tertiary": "#005d4d",
+                        "surface-dim": "#d9dadb",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#ffb2b7",
+                        "outline": "#906f70",
+                        "surface-container": "#edeeef",
+                        "background": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#343d96",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#002019"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "base": "8px",
+                        "section-gap": "64px",
+                        "stack-sm": "8px",
+                        "stack-lg": "32px",
+                        "container-margin": "24px",
+                        "gutter": "16px",
+                        "stack-md": "16px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "title-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "label-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "title-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopNavBar Component -->
+<header class="bg-surface-container-lowest shadow-sm docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-6 md:px-10 h-20 max-w-7xl mx-auto">
+<div class="flex items-center gap-4 text-title-md font-headline-lg text-deep-crimson">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span>Dhanyaa Heart &amp; Diabetes</span>
+</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="#">Specialities</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="#">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="#">About Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="#">Contact</a>
+</nav>
+<div class="hidden md:flex items-center gap-4">
+<button class="flex items-center gap-2 text-primary hover:text-deep-crimson transition-colors duration-200 text-label-md font-label-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+<span>Emergency</span>
+</button>
+<button class="bg-deep-crimson text-on-primary px-6 py-2 rounded-full text-label-md font-label-md hover:opacity-90 transition-opacity flex items-center gap-2">
+<span class="material-symbols-outlined">schedule</span>
+<span>Book Appointment</span>
+</button>
+</div>
+<button class="md:hidden text-on-surface-variant">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</header>
+<main class="flex-grow flex flex-col">
+<!-- Hero Section -->
+<section class="relative bg-surface-container-low py-section-gap px-container-margin overflow-hidden">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center relative z-10">
+<div class="flex flex-col gap-stack-md">
+<h1 class="text-headline-lg-mobile md:text-headline-xl font-headline-xl text-on-surface">Precision in Heart &amp; Diabetes Care</h1>
+<p class="text-body-md md:text-body-lg font-body-lg text-on-surface-variant max-w-lg">Expert, compassionate care tailored to your specific needs. Trust our specialists to guide you towards better health with advanced diagnostics and treatment.</p>
+<div class="flex flex-wrap gap-4 mt-stack-sm">
+<button class="bg-deep-crimson text-on-primary px-8 py-3 rounded-full text-label-md font-label-md shadow-lg hover:shadow-xl transition-shadow flex items-center gap-2">
+<span>Book Appointment</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="border border-outline text-on-surface px-8 py-3 rounded-full text-label-md font-label-md hover:bg-surface-variant transition-colors">
+                            Explore Services
+                        </button>
+</div>
+</div>
+<div class="relative h-96 md:h-[500px] w-full rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-surface-variant">
+<img alt="Dhanyaa Heart and Diabetes Centre" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm5o5PUAxE2CkBoWc0NxbV46ufMYJByO4no8-__GorpB-e_BfXPqA-ttTsWAO_qUB5dBmDJHf3cak7oqg8jcVgUUD5dPPEUVv_SYb-_SHAeEBNc-KiUXoMeP1XoWyUEu-BoDWvbNegMBzsVTXdZRLf0yc23C7kUrDtR5idTpJwmJm4LtIEtTHlGSj_7O_-_MksyRyXgkicNB2Qk4YznErrDQFFgeMeCGCaIsnD-1Ckl9WZc4mFhfLUSfjaWGq2UbQ35si0G8H1PIV0"/>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-gap px-container-margin bg-background">
+<div class="max-w-7xl mx-auto flex flex-col gap-stack-lg">
+<div class="text-center max-w-2xl mx-auto flex flex-col gap-stack-sm">
+<h2 class="text-headline-lg font-headline-lg text-on-surface">Our Specialities</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">Comprehensive medical care focused on your well-being, delivered by experienced professionals.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-md">
+<!-- Cardiology Card -->
+<div class="bg-surface-container-lowest rounded-xl p-8 flex flex-col gap-stack-sm shadow-[0_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.1)] transition-shadow border border-surface-variant relative overflow-hidden group">
+<div class="w-12 h-12 rounded-full bg-soft-red-bg text-deep-crimson flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">monitor_heart</span>
+</div>
+<h3 class="text-title-md font-title-md text-on-surface">Cardiology</h3>
+<p class="text-body-md font-body-md text-on-surface-variant flex-grow">Advanced diagnostic and therapeutic procedures for heart conditions, ensuring optimal cardiac health.</p>
+<a class="text-deep-crimson font-label-md text-label-md mt-4 flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                            Learn more <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Diabetology Card -->
+<div class="bg-surface-container-lowest rounded-xl p-8 flex flex-col gap-stack-sm shadow-[0_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.1)] transition-shadow border border-surface-variant relative overflow-hidden group">
+<div class="w-12 h-12 rounded-full bg-blue-50 text-clinical-blue flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+</div>
+<h3 class="text-title-md font-title-md text-on-surface">Diabetology</h3>
+<p class="text-body-md font-body-md text-on-surface-variant flex-grow">Personalized management plans for diabetes, focusing on lifestyle, medication, and continuous monitoring.</p>
+<a class="text-clinical-blue font-label-md text-label-md mt-4 flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                            Learn more <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- General Medicine Card -->
+<div class="bg-surface-container-lowest rounded-xl p-8 flex flex-col gap-stack-sm shadow-[0_4px_20px_rgba(0,0,0,0.05)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.1)] transition-shadow border border-surface-variant relative overflow-hidden group">
+<div class="w-12 h-12 rounded-full bg-green-50 text-success-green flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">stethoscope</span>
+</div>
+<h3 class="text-title-md font-title-md text-on-surface">General Medicine</h3>
+<p class="text-body-md font-body-md text-on-surface-variant flex-grow">Comprehensive primary care addressing a wide range of health concerns with a patient-centric approach.</p>
+<a class="text-success-green font-label-md text-label-md mt-4 flex items-center gap-1 group-hover:gap-2 transition-all" href="#">
+                            Learn more <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Component -->
+<footer class="bg-surface-container-highest mt-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-6 py-12 max-w-7xl mx-auto text-on-surface">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+<div class="text-title-md font-headline-lg text-deep-crimson flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span>Dhanyaa</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant text-sm">Precision in Care, Trust in Healing.</p>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant mb-2">Quick Links</h4>
+<a class="text-body-md font-body-md hover:text-deep-crimson transition-all" href="#">Cardiology</a>
+<a class="text-body-md font-body-md hover:text-deep-crimson transition-all" href="#">Diabetology</a>
+<a class="text-body-md font-body-md hover:text-deep-crimson transition-all" href="#">General Medicine</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant mb-2">Patient Info</h4>
+<a class="text-body-md font-body-md hover:text-deep-crimson transition-all" href="#">Patient Portal</a>
+<a class="text-body-md font-body-md hover:text-deep-crimson transition-all" href="#">Careers</a>
+<a class="text-body-md font-body-md hover:text-deep-crimson transition-all" href="#">Privacy Policy</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant mb-2">Contact</h4>
+<p class="text-body-md font-body-md text-on-surface-variant flex items-start gap-2">
+<span class="material-symbols-outlined text-sm mt-1">location_on</span>
+<span>Coimbatore, Tamil Nadu</span>
+</p>
+</div>
+</div>
+<div class="border-t border-surface-variant py-6 text-center">
+<p class="text-label-sm font-label-sm text-on-surface-variant">© 2024 Dhanyaa Heart and Diabetes Centre. Precision in Care, Trust in Healing. Coimbatore.</p>
+</div>
+</footer>
+</main>
+</body></html>
